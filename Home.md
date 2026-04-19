@@ -131,7 +131,7 @@ echo "History has been rewritten. You may want to run 'git log --pretty=fuller' 
 set -euo pipefail
 
 NEW_NAME="axdoomer"
-NEW_EMAIL="alexandrexavier@live.ca"
+NEW_EMAIL="alexandre-xavier@live.ca"
 MAILMAP_FILE=".mailmap.tmp"
 
 echo "=== Generating mailmap to map everything to ${NEW_NAME} <${NEW_EMAIL}> ==="
