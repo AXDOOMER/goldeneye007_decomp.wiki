@@ -117,7 +117,7 @@ echo "History has been rewritten. You may want to run 'git log --pretty=fuller' 
 # This script:
 #   1. Scans the entire repository history for every unique author and committer.
 #   2. Generates a .mailmap file that maps EVERYONE to the same user:
-#        axdoomer <alexandrexavier@live.ca>
+#        axdoomer <alexandre-xavier@live.ca>
 #   3. Runs git filter-repo to rewrite all commits (author + committer fields).
 #
 # WARNING:
